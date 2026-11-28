@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Honest Deals — Black Friday Deal Finder</title>
+<meta name="description" content="Real Black Friday and Cyber Monday deals, each one checked at its store or in a named roundup, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <p class="brand">Honest Deals</p>
+  <h1>Black Friday Deal Finder</h1>
+  <p class="tagline">Real deals only: every price on this board was read at the store itself or in a named deals roundup during Black Friday week 2026, and every deal carries an honest verdict — including the ones that are nothing special.</p>
+</header>
+<section class="controls" aria-label="Search and filters">
+  <label class="control control-search">Search
+    <input id="f-query" type="search" placeholder="Try “OLED”, “AirPods”, “controller”…" autocomplete="off">
+  </label>
+  <label class="control">Category
+    <select id="f-category"></select>
+  </label>
+  <label class="control">Store
+    <select id="f-store"></select>
+  </label>
+  <label class="control">Discount
+    <select id="f-discount">
+      <option value="0">Any discount</option>
+      <option value="25">25% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+  </label>
+  <label class="control">Verdict
+    <select id="f-verdict">
+      <option value="all">Any verdict</option>
+      <option value="new-low">New low</option>
+      <option value="strong">Strong price</option>
+      <option value="routine">Routine sale</option>
+      <option value="inflated">Inflated — skip</option>
+    </select>
+  </label>
+  <label class="control">Sort by
+    <select id="f-sort">
+      <option value="discount">Biggest discount %</option>
+      <option value="verdict">Best verdict first</option>
+      <option value="saving">Biggest saving $</option>
+      <option value="price-low">Lowest price</option>
+    </select>
+  </label>
+</section>
+<p id="summary" class="summary" role="status"></p>
+<main id="grid" class="grid"></main>
+<footer class="colophon">
+  <h2>How these deals were checked</h2>
+  <p>Each price was read on 27–28 November 2026, at the store's own product page or in a deals roundup that names the store; the card on each deal says which, and when. “Usual price” is the store's regular or comparable value as shown at the check. Prices and stock change fast during Black Friday — the store's page is the final word, and a deal that has gone back up is a deal that has ended. Verdicts are the checker's own judgement from the evidence on each card: a big percentage off an inflated “comparable value” is called out, not celebrated.</p>
+  <p>Honest Deals is an independent finder. It takes no commission and no payment for placement; the order deals appear in is set only by the sort you choose.</p>
+</footer>
+</body>
+</html>

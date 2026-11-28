@@ -1,0 +1,274 @@
+/* Honest Deals: a midnight-sale look — deep navy, warm amber, card board. One stylesheet for
+   the whole site; the layout is a responsive grid that collapses to a single column on phones. */
+
+:root {
+  --ink: #f4f1ea;
+  --ink-dim: #b9b4a6;
+  --bg: #10131f;
+  --panel: #1a1f31;
+  --panel-edge: #2c3350;
+  --amber: #ffb43a;
+  --amber-ink: #231a05;
+  --green: #3ecf7a;
+  --teal: #39c2c9;
+  --grey: #9aa3b2;
+  --red: #ff6b5e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.masthead {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 36px 20px 8px;
+}
+
+.brand {
+  margin: 0;
+  color: var(--amber);
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.masthead h1 {
+  margin: 6px 0 8px;
+  font-size: clamp(30px, 5vw, 46px);
+  line-height: 1.1;
+}
+
+.tagline {
+  margin: 0;
+  max-width: 68ch;
+  color: var(--ink-dim);
+}
+
+.controls {
+  max-width: 1120px;
+  margin: 22px auto 0;
+  padding: 16px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: var(--panel);
+  border-top: 1px solid var(--panel-edge);
+  border-bottom: 1px solid var(--panel-edge);
+}
+
+.control {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-dim);
+}
+
+.control-search {
+  flex: 1 1 220px;
+}
+
+.control input,
+.control select {
+  padding: 9px 10px;
+  border: 1px solid var(--panel-edge);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--ink);
+  font: 15px system-ui, sans-serif;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.control input:focus,
+.control select:focus {
+  outline: 2px solid var(--amber);
+  outline-offset: 1px;
+}
+
+.summary {
+  max-width: 1120px;
+  margin: 16px auto 0;
+  padding: 0 20px;
+  color: var(--ink-dim);
+  font-size: 14px;
+}
+
+.grid {
+  max-width: 1120px;
+  margin: 12px auto 0;
+  padding: 0 20px 8px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--panel-edge);
+  border-radius: 14px;
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.store {
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 13px;
+  color: var(--amber);
+}
+
+.discount {
+  background: var(--amber);
+  color: var(--amber-ink);
+  font-weight: 800;
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 14px;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 19px;
+  line-height: 1.3;
+}
+
+.prices {
+  margin: 0;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.was {
+  color: var(--ink-dim);
+  text-decoration: line-through;
+}
+
+.saving {
+  margin: 0;
+  color: var(--ink-dim);
+  font-size: 14px;
+}
+
+.verdict {
+  margin: 0;
+  font-size: 14.5px;
+  border-left: 4px solid var(--grey);
+  padding-left: 10px;
+}
+
+.verdict-label {
+  display: inline-block;
+  font-weight: 800;
+  border-radius: 6px;
+  padding: 0 7px;
+  margin-right: 4px;
+  background: var(--grey);
+  color: #10131f;
+}
+
+.verdict-new-low {
+  border-left-color: var(--green);
+}
+
+.verdict-new-low .verdict-label {
+  background: var(--green);
+}
+
+.verdict-strong {
+  border-left-color: var(--teal);
+}
+
+.verdict-strong .verdict-label {
+  background: var(--teal);
+}
+
+.verdict-routine {
+  border-left-color: var(--grey);
+}
+
+.verdict-inflated {
+  border-left-color: var(--red);
+}
+
+.verdict-inflated .verdict-label {
+  background: var(--red);
+}
+
+.checked {
+  margin: 0;
+  color: var(--ink-dim);
+  font-size: 13px;
+}
+
+.go {
+  margin-top: auto;
+  color: var(--amber);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.go:hover,
+.go:focus {
+  text-decoration: underline;
+}
+
+.empty {
+  grid-column: 1 / -1;
+  background: var(--panel);
+  border: 1px dashed var(--panel-edge);
+  border-radius: 14px;
+  padding: 22px;
+  color: var(--ink-dim);
+}
+
+.colophon {
+  max-width: 1120px;
+  margin: 26px auto 0;
+  padding: 8px 20px 44px;
+  color: var(--ink-dim);
+  font-size: 14.5px;
+}
+
+.colophon h2 {
+  color: var(--ink);
+  font-size: 18px;
+}
+
+@media (max-width: 560px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .controls {
+    flex-direction: column;
+  }
+
+  .price {
+    font-size: 25px;
+  }
+}
